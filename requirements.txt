@@ -1,0 +1,6 @@
+sentencepiece>=0.1.99   # load + train the tokenizer
+PyYAML>=6.0             # training config
+
+# optional — only for scripts/eval/tokenizer_fertility.py comparisons:
+# tiktoken>=0.5
+# transformers>=4.40
